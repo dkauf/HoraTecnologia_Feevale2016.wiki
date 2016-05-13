@@ -1,6 +1,6 @@
-Welcome to the HoraTecnologia_Feevale2016 wiki!
+##Welcome to the HoraTecnologia_Feevale2016 wiki!
 
-Preparação do Ambiente
+###Preparação do Ambiente
 
 	Pré-requisitos de Software
 	
