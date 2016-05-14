@@ -4,7 +4,6 @@
 
 	Pré-requisitos de Software
 	
-	
 	Para não interferir na duração da oficina, preparamos este pequeno documento com orientações para a preparação do ambiente. Abaixo segue as versões necessárias e respectivos locais para realizar download dos mesmos.
 
 Java SE Development Kit 7
