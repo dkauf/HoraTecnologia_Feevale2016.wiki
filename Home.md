@@ -2,9 +2,9 @@
 
 ###Preparação do Ambiente
 
-	Pré-requisitos de Software
+Pré-requisitos de Software   
 	
-	Para não interferir na duração da oficina, preparamos este pequeno documento com orientações para a preparação do ambiente. Abaixo segue as versões necessárias e respectivos locais para realizar download dos mesmos.
+Para não interferir na duração da oficina, preparamos este pequeno documento com orientações para a preparação do ambiente. Abaixo segue as versões necessárias e respectivos locais para realizar download dos mesmos.
 
 Java SE Development Kit 7
 O JDK é um kit de desenvolvimento Java fornecido livremente pela Sun. Constitui um conjunto de programas que engloba compilador, interpretador e utilitários, entre outros, fornecendo um pacote de ferramentas básicas para o desenvolvimento de aplicações Java.
